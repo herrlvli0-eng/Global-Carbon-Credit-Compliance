@@ -2,6 +2,8 @@
 
 面向汽车企业的本地网页工具，用于把全球车型技术参数、16 个国家/地区销量矩阵和法规规则库串起来，快速测算各市场碳积分正负、罚款金额和潜在买分/pooling 对象。
 
+Global Auto Carbon Credit Compliance Dashboard is a local web MVP for automakers to monitor multi-market CO2 / carbon-credit compliance, compare testing protocols, analyze credit trading rules, and estimate non-compliance penalties.
+
 ## 本地运行
 
 ```bash
